@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BARON SMM PANEL</title>
+
+<style>
+
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial;
+    background: radial-gradient(circle, #000000, #0a0000, #000000);
+    color: red;
+    overflow-x: hidden;
+}
+
+/* BLOOD EFFECT */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: repeating-linear-gradient(
+        to bottom,
+        rgba(255,0,0,0.05),
+        rgba(255,0,0,0.05) 2px,
+        transparent 2px,
+        transparent 6px
+    );
+    animation: bloodMove 5s linear infinite;
+}
+
+@keyframes bloodMove {
+    from { background-position: 0 0; }
+    to { background-position: 0 100px; }
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: black;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: red;
+    text-shadow: 0 0 10px red, 0 0 30px darkred;
+    animation: flicker 1.5s infinite;
+}
+
+@keyframes flicker {
+    0% { opacity: 1; }
+    50% { opacity: 0.6; }
+    100% { opacity: 1; }
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    background: darkred;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px red;
+}
+
+/* SERVICES */
+.services {
+    text-align: center;
+    padding: 60px;
+}
+
+.card {
+    display: inline-block;
+    background: #1a0000;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid red;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px red;
+}
+
+/* PAYMENT */
+.payment {
+    text-align: center;
+    padding: 80px;
+}
+
+.payment h2 {
+    text-shadow: 0 0 10px red, 0 0 30px darkred;
+}
+
+.qr-box {
+    margin: 20px auto;
+    padding: 20px;
+    width: 240px;
+    background: black;
+    border: 2px solid red;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 10px red; }
+    50% { box-shadow: 0 0 30px red; }
+    100% { box-shadow: 0 0 10px red; }
+}
+
+button {
+    padding: 12px 25px;
+    background: darkred;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: red;
+    box-shadow: 0 0 20px red;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+}
+
+/* FLICKER SCREEN */
+@keyframes screenFlicker {
+    0% { opacity: 1; }
+    95% { opacity: 1; }
+    96% { opacity: 0.7; }
+    100% { opacity: 1; }
+}
+
+body {
+    animation: screenFlicker 3s infinite;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BARON</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Payment</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>💀 World's Cheapest SMM Panel 💀</h1>
+    <p>Boost your social media instantly 🚀</p>
+    <button onclick="alert('Welcome to BARON 💀')">Get Started</button>
+</section>
+
+<section class="services">
+    <h2>🔥 Services 🔥</h2>
+    <div class="card">Instagram Followers</div>
+    <div class="card">YouTube Views</div>
+    <div class="card">TikTok Likes</div>
+</section>
+
+<section class="payment">
+    <h2>💀 MAKE PAYMENT 💀</h2>
+
+    <div class="qr-box">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=upi://pay?pa=selerxmandal@fam&pn=BARON&cu=INR">
+    </div>
+
+    <p>UPI: selerxmandal@fam</p>
+
+    <button onclick="paid()">I HAVE PAID</button>
+</section>
+
+<footer>
+    <p>© 2026 BARON PANEL 💀</p>
+</footer>
+
+<script>
+function paid() {
+    alert("💀 Payment submitted! Wait for confirmation...");
+}
+
+/* RANDOM HORROR FLICKER */
+setInterval(() => {
+    document.body.style.opacity = (Math.random() > 0.95) ? "0.85" : "1";
+}, 100);
+</script>
+
+</body>
+</html>
